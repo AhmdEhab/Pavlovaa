@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
 body {
     background: #0f3028;
     margin: 0;
@@ -193,10 +195,10 @@ body {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, 
-        rgba(15, 48, 40, 0.95) 0%, 
-        rgba(15, 48, 40, 0.4) 50%, 
-        transparent 100%);
+    background: linear-gradient(to top,
+            rgba(15, 48, 40, 0.95) 0%,
+            rgba(15, 48, 40, 0.4) 50%,
+            transparent 100%);
     z-index: 1;
     transition: opacity 0.4s ease;
 }
@@ -251,30 +253,65 @@ body {
     border: 1px solid rgba(216, 155, 60, 0.3);
 }
 
-/* --- Specific Backgrounds --- */
-#watermelonsoda::before { background-image: url(images/melonsoda.png); }
-#berrysoda::before { background-image: url(images/berrysoda.png); }
-#peachsoda::before { background-image: url(images/peachsoda.png); }
-#passion::before { background-image: url(images/hawai.png); }
-#tropical::before { background-image: url(images/trobiacal.png); }
-#pineapplesoda::before { background-image: url(images/pinapplesoda.png); }
-#Mojitto::before { background-image: url(images/mojito.png); }
+#watermelonsoda::before {
+    background-image: url(images/melonsoda.png);
+}
+
+#berrysoda::before {
+    background-image: url(images/berrysoda.png);
+}
+
+#peachsoda::before {
+    background-image: url(images/peachsoda.png);
+}
+
+#passion::before {
+    background-image: url(images/hawai.png);
+}
+
+#tropical::before {
+    background-image: url(images/trobiacal.png);
+}
+
+#pineapplesoda::before {
+    background-image: url(images/pinapplesoda.png);
+}
+
+#Mojitto::before {
+    background-image: url(images/mojito.png);
+}
+
 
 /* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
-    #freshjuice-hero { padding-top: 80px; padding-bottom: 40px; }
-    .fresh-hero-title { font-size: 48px; }
-    .products-head1 { font-size: 36px; margin: 60px 0 30px; }
-    
+    #freshjuice-hero {
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+
+    .fresh-hero-title {
+        font-size: 48px;
+    }
+
+    .products-head1 {
+        font-size: 36px;
+        margin: 60px 0 30px;
+    }
+
     .products-grid {
         grid-template-columns: 1fr;
         padding: 0 20px 60px;
         gap: 30px;
     }
-    
-    .product-card { height: 400px; }
-    .products-name { font-size: 26px; }
-    
+
+    .product-card {
+        height: 400px;
+    }
+
+    .products-name {
+        font-size: 26px;
+    }
+
     .back-btn {
         margin-bottom: 20px;
         font-size: 10px;

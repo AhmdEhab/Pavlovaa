@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
 body {
     background: #0f3028;
     margin: 0;
@@ -193,10 +195,10 @@ body {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, 
-        rgba(15, 48, 40, 0.95) 0%, 
-        rgba(15, 48, 40, 0.4) 50%, 
-        transparent 100%);
+    background: linear-gradient(to top,
+            rgba(15, 48, 40, 0.95) 0%,
+            rgba(15, 48, 40, 0.4) 50%,
+            transparent 100%);
     z-index: 1;
     transition: opacity 0.4s ease;
 }
@@ -219,7 +221,7 @@ body {
 .products-name {
     color: #f4c27a;
     font-family: 'Cormorant Garamond', serif;
-    font-size: 28px;
+    font-size: 32px;
     font-weight: 600;
     margin: 0;
     letter-spacing: 1px;
@@ -230,7 +232,7 @@ body {
 .products-desc {
     color: #dcdcdc;
     font-family: 'Jost', sans-serif;
-    font-size: 13px;
+    font-size: 14px;
     letter-spacing: 1px;
     text-transform: uppercase;
     margin: 10px 0 20px;
@@ -241,62 +243,158 @@ body {
     display: inline-block;
     color: #ffffff;
     font-family: 'Jost', sans-serif;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 600;
-    letter-spacing: 1.5px;
+    letter-spacing: 2px;
     background: rgba(216, 155, 60, 0.2);
     backdrop-filter: blur(10px);
-    padding: 6px 15px;
+    padding: 8px 20px;
     border-radius: 100px;
     border: 1px solid rgba(216, 155, 60, 0.3);
-    margin: 2px;
 }
 
-/* --- Specific Backgrounds --- */
-#RectangleWaffle::before { background-image: url(images/waffler.png); }
-#WafflePites::before { background-image: url(images/waffleamall.png); }
-#WafflePites1::before { background-image: url(images/waafflelarge.png); }
-#WaffleBubbles::before { background-image: url(images/wafflebub.png); }
-#FottchiniCrepe::before { background-image: url("images/Fottchini Crepe.png"); }
-#CrepeSushi::before { background-image: url("images/crepe suchi.png"); }
-#CrepeSushi1::before { background-image: url(images/wafflesuchi1.png); }
-#CrepeSushi2::before { background-image: url("images/crepe suchi.png"); }
-#Donuts::before { background-image: url(images/donuts.png); }
-#Cinnabon::before { background-image: url(images/cinnabon.png); }
-#Cookies::before { background-image: url(images/cookies.png); }
-#Pancake1::before { background-image: url(images/10.png); }
-#Pancake2::before { background-image: url(images/20.png); }
-#RocherCake::before { background-image: url(images/rochercake.png); }
-#ChocolateWalnut::before { background-image: url(images/3eeeen.png); }
-#NutellaCake::before { background-image: url(images/nuttelacake.png); }
-#FloutsCake::before { background-image: url(images/flouts.png); }
-#LotusCake::before { background-image: url(images/lotuscake.png); }
-#RedVelvet::before { background-image: url(images/redvelvet.png); }
-#KinderCake::before { background-image: url(images/kindercake.png); }
-#Cheesecake::before { background-image: url(images/cheesecake.png); }
-#LotusCheesecake::before { background-image: url(images/lotuscheese.png); }
-#SanSebastian::before { background-image: url(images/san.png); }
-#MiniCake::before { background-image: url(images/mimi.png); }
-#MoltenNutella::before { background-image: url(images/multn.png); }
-#MoltenLotus::before { background-image: url(images/moltunlotus.png); }
-#MiniTiramisu::before { background-image: url(images/mtra.png); }
-#MiniCheesecake::before { background-image: url(images/minicheeeese.png); }
+#RectangleWaffle::before {
+    background-image: url(images/waffler.png);
+}
+
+#WafflePites::before {
+    background-image: url(images/waffleamall.png);
+}
+
+#WafflePites1::before {
+    background-image: url(images/waafflelarge.png);
+}
+
+#WaffleBubbles::before {
+    background-image: url(images/wafflebub.png);
+}
+
+#FottchiniCrepe::before {
+    background-image: url("images/Fottchini Crepe.png");
+}
+
+#CrepeSushi::before {
+    background-image: url("images/crepe suchi.png");
+}
+
+#CrepeSushi1::before {
+    background-image: url(images/wafflesuchi1.png);
+}
+
+#CrepeSushi2::before {
+    background-image: url("images/crepe suchi.png");
+}
+
+#Donuts::before {
+    background-image: url(images/donuts.png);
+}
+
+#Cinnabon::before {
+    background-image: url(images/cinnabon.png);
+}
+
+#Cookies::before {
+    background-image: url(images/cookies.png);
+}
+
+#Pancake1::before {
+    background-image: url(images/10.png);
+}
+
+#Pancake2::before {
+    background-image: url(images/20.png);
+}
+
+#RocherCake::before {
+    background-image: url(images/rochercake.png);
+}
+
+#ChocolateWalnut::before {
+    background-image: url(images/3eeeen.png);
+}
+
+#NutellaCake::before {
+    background-image: url(images/nuttelacake.png);
+}
+
+#FloutsCake::before {
+    background-image: url(images/flouts.png);
+}
+
+#LotusCake::before {
+    background-image: url(images/lotuscake.png);
+}
+
+#RedVelvet::before {
+    background-image: url(images/redvelvet.png);
+}
+
+#KinderCake::before {
+    background-image: url(images/kindercake.png);
+}
+
+#Cheesecake::before {
+    background-image: url(images/cheesecake.png);
+}
+
+#LotusCheesecake::before {
+    background-image: url(images/lotuscheese.png);
+}
+
+#SanSebastian::before {
+    background-image: url(images/san.png);
+}
+
+#MiniCake::before {
+    background-image: url(images/mimi.png);
+}
+
+#MoltenNutella::before {
+    background-image: url(images/multn.png);
+}
+
+#MoltenLotus::before {
+    background-image: url(images/moltunlotus.png);
+}
+
+#MiniTiramisu::before {
+    background-image: url(images/mtra.png);
+}
+
+#MiniCheesecake::before {
+    background-image: url(images/minicheeeese.png);
+}
 
 /* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
-    #freshjuice-hero { padding-top: 80px; padding-bottom: 40px; }
-    .fresh-hero-title { font-size: 48px; }
-    .products-head1 { font-size: 36px; margin: 60px 0 30px; }
-    
+    #freshjuice-hero {
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+
+    .fresh-hero-title {
+        font-size: 48px;
+    }
+
+    .products-head1 {
+        font-size: 36px;
+        margin: 60px 0 30px;
+    }
+
     .products-grid {
         grid-template-columns: 1fr;
         padding: 0 20px 60px;
         gap: 30px;
     }
-    
-    .product-card { height: 400px; }
-    .products-name { font-size: 24px; }
-    
+
+    .product-card {
+        height: 400px;
+    }
+
+    .products-name {
+        font-size: 26px;
+    }
+
     .back-btn {
         margin-bottom: 20px;
         font-size: 10px;

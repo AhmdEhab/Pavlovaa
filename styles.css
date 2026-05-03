@@ -797,19 +797,37 @@ body {
     font-family: 'Jost', sans-serif;
 }
 
+.map-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .map-btn {
-    display: inline-block;
-    background-color: #c9892a;
-    color: #0e2f2b;
-    padding: 10px 20px;
+    display: block;
+    width: 200px;
+    text-align: center;
+    background: transparent;
+    color: #d89b3c;
+    padding: 12px 28px;
     font-size: 12px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 500;
     letter-spacing: 2px;
     text-decoration: none;
-    transition: 0.3s;
+    text-transform: uppercase;
+    border: 1px solid rgba(216, 155, 60, 0.4);
+    border-radius: 8px;
+    margin: 6px 0;
+    transition: all 0.4s ease;
 }
 
 .map-btn:hover {
-    background-color: #c89b3c;
+    background: #d89b3c;
+    color: #0e2f2b;
+    border-color: #d89b3c;
+    box-shadow: 0 4px 20px rgba(216, 155, 60, 0.3);
+    transform: translateY(-2px);
 }
 
 
@@ -1358,7 +1376,29 @@ body {
     .map-card {
         order: 2;
         max-width: 100%;
-        height: 300px;
+        width: 100%;
+        height: auto;
+        min-height: 280px;
+        padding: 30px 20px;
+        box-sizing: border-box;
+    }
+
+    .map-btn {
+        width: 100%;
+        max-width: 240px;
+        padding: 14px 20px;
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .map-content p {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .pin {
+        font-size: 24px;
+        margin-bottom: 10px;
     }
 
     .contact-text h2 {
