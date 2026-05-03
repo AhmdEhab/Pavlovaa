@@ -133,7 +133,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Text Menu List --- */
 
 .menu-wrap {
     max-width: 500px;
@@ -218,7 +217,6 @@ body {
     letter-spacing: 1px;
 }
 
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
     #freshjuice-hero {
         padding-top: 80px;

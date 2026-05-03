@@ -131,7 +131,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Products Grid --- */
 
 .products-head1 {
     color: #f4c27a;
@@ -253,80 +252,78 @@ body {
     border: 1px solid rgba(216, 155, 60, 0.3);
 }
 
-/* --- Specific Backgrounds --- */
 #Espresso::before {
-    background-image: url(images/espresso.png);
+    background-image: url(images/espresso.webp);
 }
 
 #EspressoAV::before {
-    background-image: url(images/espresso.png);
+    background-image: url(images/espresso.webp);
 }
 
 #Makato::before {
-    background-image: url(images/maccha111.png);
+    background-image: url(images/maccha111.webp);
 }
 
 #Americano::before {
-    background-image: url(images/amrecanoblack.png);
+    background-image: url(images/amrecanoblack.webp);
 }
 
 #AmericanoCM::before {
-    background-image: url(images/amricanowhite.png);
+    background-image: url(images/amricanowhite.webp);
 }
 
 #flatW::before {
-    background-image: url(images/flatwhite.png);
+    background-image: url(images/flatwhite.webp);
 }
 
 #Cappuccino::before {
-    background-image: url(images/cappuchino.png);
+    background-image: url(images/cappuchino.webp);
 }
 
 #CaffèL::before {
-    background-image: url(images/caffelatte.png);
+    background-image: url(images/caffelatte.webp);
 }
 
 #spanish::before {
-    background-image: url(images/hotspain.png);
+    background-image: url(images/hotspain.webp);
 }
 
 #Mocha::before {
-    background-image: url(images/hotmoca.png);
+    background-image: url(images/hotmoca.webp);
 }
 
 #WhiteMocha::before {
-    background-image: url(images/whitemocha.png);
+    background-image: url(images/whitemocha.webp);
 }
 
 #HazelnutCO::before {
-    background-image: url(images/hhcoffe.png);
+    background-image: url(images/hhcoffe.webp);
 }
 
 #Nescafe::before {
-    background-image: url(images/nescafe.png);
+    background-image: url(images/nescafe.webp);
 }
 
 #Hotcho::before {
-    background-image: url(images/hotchoco.png);
+    background-image: url(images/hotchoco.webp);
 }
 
 #Hazelnutchooo::before {
-    background-image: url(images/hnhotchoco.png);
+    background-image: url(images/hnhotchoco.webp);
 }
 
 #Tea::before {
-    background-image: url(images/tea.png);
+    background-image: url(images/tea.webp);
 }
 
 #turkeyco::before {
-    background-image: url(images/turkish.png);
+    background-image: url(images/turkish.webp);
 }
 
 #frenchco::before {
-    background-image: url(images/frenchcoffe.png);
+    background-image: url(images/frenchcoffe.webp);
 }
 
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
     #freshjuice-hero {
         padding-top: 80px;

@@ -255,27 +255,27 @@ body {
 
 
 #pineapple::before {
-    background-image: url(images/pineapple.png);
+    background-image: url(images/pineapple.webp);
 }
 
 #Watermelon::before {
-    background-image: url(images/watermelon.png);
+    background-image: url(images/watermelon.webp);
 }
 
 #berry::before {
-    background-image: url(images/berry.png);
+    background-image: url(images/berry.webp);
 }
 
 #pilemonsmotie::before {
-    background-image: url(images/pineapplelemon.png);
+    background-image: url(images/pineapplelemon.webp);
 }
 
 #lemonsmoothiemint::before {
-    background-image: url(images/lemonwithmint.png);
+    background-image: url(images/lemonwithmint.webp);
 }
 
 #tropical::before {
-    background-image: url(images/tropical.png);
+    background-image: url(images/tropical.webp);
 }
 
 

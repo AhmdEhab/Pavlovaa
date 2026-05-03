@@ -131,7 +131,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Products Grid --- */
 
 .products-head1 {
     color: #f4c27a;
@@ -255,55 +254,55 @@ body {
 
 
 #vanilla::before {
-    background-image: url(images/vanillamilk.png);
+    background-image: url(images/vanillamilk.webp);
 }
 
 #Caramel::before {
-    background-image: url(images/caramelmilk.png);
+    background-image: url(images/caramelmilk.webp);
 }
 
 #Chocolate::before {
-    background-image: url(images/checolatemilk.png);
+    background-image: url(images/checolatemilk.webp);
 }
 
 #Strawberry::before {
-    background-image: url(images/smilkpng.png);
+    background-image: url(images/smilkpng.webp);
 }
 
 #Blueberry::before {
-    background-image: url(images/berrymilk.png);
+    background-image: url(images/berrymilk.webp);
 }
 
 #Lotus::before {
-    background-image: url(images/lotusmilk.png);
+    background-image: url(images/lotusmilk.webp);
 }
 
 #Oreo::before {
-    background-image: url(images/oreomilk.png);
+    background-image: url(images/oreomilk.webp);
 }
 
 #Espresso::before {
-    background-image: url(images/espmilk.png);
+    background-image: url(images/espmilk.webp);
 }
 
 #Mocha::before {
-    background-image: url(images/moccamilk.png);
+    background-image: url(images/moccamilk.webp);
 }
 
 #Flotuts::before {
-    background-image: url(images/floatlotus.png);
+    background-image: url(images/floatlotus.webp);
 }
 
 #Foreo::before {
-    background-image: url(images/floatingoreo.png);
+    background-image: url(images/floatingoreo.webp)
 }
 
 #Fkinder::before {
-    background-image: url(images/floatingkinder.png);
+    background-image: url(images/floatingkinder.webp);
 }
 
 #FT::before {
-    background-image: url(images/floatingtwinkez.png);
+    background-image: url(images/floatingtwinkez.webp);
 }
 
 @media (max-width: 768px) {

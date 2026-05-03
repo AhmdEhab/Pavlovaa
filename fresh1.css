@@ -16,7 +16,6 @@ body {
     overflow: hidden;
 }
 
-/* --- Navigation Buttons --- */
 
 .back-btn {
     display: inline-flex;
@@ -133,7 +132,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Text Menu List --- */
 
 .menu-wrap {
     max-width: 500px;

@@ -254,118 +254,117 @@ body {
 }
 
 #RectangleWaffle::before {
-    background-image: url(images/waffler.png);
+    background-image: url(images/waffler.webp);
 }
 
 #WafflePites::before {
-    background-image: url(images/waffleamall.png);
+    background-image: url(images/waffleamall.webp);
 }
 
 #WafflePites1::before {
-    background-image: url(images/waafflelarge.png);
+    background-image: url(images/waafflelarge.webp);
 }
 
 #WaffleBubbles::before {
-    background-image: url(images/wafflebub.png);
+    background-image: url(images/wafflebub.webp);
 }
 
 #FottchiniCrepe::before {
-    background-image: url("images/Fottchini Crepe.png");
+    background-image: url("images/Fottchini Crepe.webp");
 }
 
 #CrepeSushi::before {
-    background-image: url("images/crepe suchi.png");
+    background-image: url("images/crepe suchi.webp");
 }
 
 #CrepeSushi1::before {
-    background-image: url(images/wafflesuchi1.png);
+    background-image: url(images/wafflesuchi1.webp);
 }
 
 #CrepeSushi2::before {
-    background-image: url("images/crepe suchi.png");
+    background-image: url("images/crepe suchi.webp");
 }
 
 #Donuts::before {
-    background-image: url(images/donuts.png);
+    background-image: url(images/donuts.webp);
 }
 
 #Cinnabon::before {
-    background-image: url(images/cinnabon.png);
+    background-image: url(images/cinnabon.webp);
 }
 
 #Cookies::before {
-    background-image: url(images/cookies.png);
+    background-image: url(images/cookies.webp);
 }
 
 #Pancake1::before {
-    background-image: url(images/10.png);
+    background-image: url(images/10.webp);
 }
 
 #Pancake2::before {
-    background-image: url(images/20.png);
+    background-image: url(images/20.webp);
 }
 
 #RocherCake::before {
-    background-image: url(images/rochercake.png);
+    background-image: url(images/rochercake.webp);
 }
 
 #ChocolateWalnut::before {
-    background-image: url(images/3eeeen.png);
+    background-image: url(images/3eeeen.webp);
 }
 
 #NutellaCake::before {
-    background-image: url(images/nuttelacake.png);
+    background-image: url(images/nuttelacake.webp);
 }
 
 #FloutsCake::before {
-    background-image: url(images/flouts.png);
+    background-image: url(images/flouts.webp);
 }
 
 #LotusCake::before {
-    background-image: url(images/lotuscake.png);
+    background-image: url(images/lotuscake.webp);
 }
 
 #RedVelvet::before {
-    background-image: url(images/redvelvet.png);
+    background-image: url(images/redvelvet.webp);
 }
 
 #KinderCake::before {
-    background-image: url(images/kindercake.png);
+    background-image: url(images/kindercake.webp);
 }
 
 #Cheesecake::before {
-    background-image: url(images/cheesecake.png);
+    background-image: url(images/cheesecake.webp);
 }
 
 #LotusCheesecake::before {
-    background-image: url(images/lotuscheese.png);
+    background-image: url(images/lotuscheese.webp);
 }
 
 #SanSebastian::before {
-    background-image: url(images/san.png);
+    background-image: url(images/san.webp);
 }
 
 #MiniCake::before {
-    background-image: url(images/mimi.png);
+    background-image: url(images/mimi.webp);
 }
 
 #MoltenNutella::before {
-    background-image: url(images/multn.png);
+    background-image: url(images/multn.webp);
 }
 
 #MoltenLotus::before {
-    background-image: url(images/moltunlotus.png);
+    background-image: url(images/moltunlotus.webp);
 }
 
 #MiniTiramisu::before {
-    background-image: url(images/mtra.png);
+    background-image: url(images/mtra.webp);
 }
 
 #MiniCheesecake::before {
-    background-image: url(images/minicheeeese.png);
+    background-image: url(images/minicheeeese.webp);
 }
 
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
     #freshjuice-hero {
         padding-top: 80px;

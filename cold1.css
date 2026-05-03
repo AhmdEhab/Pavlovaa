@@ -16,7 +16,7 @@ body {
     overflow: hidden;
 }
 
-/* --- Navigation Buttons --- */
+
 
 .back-btn {
     display: inline-flex;
@@ -133,7 +133,7 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Text Menu List --- */
+
 
 .menu-wrap {
     max-width: 500px;
@@ -218,17 +218,37 @@ body {
     letter-spacing: 1px;
 }
 
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
-    #freshjuice-hero { padding-top: 80px; padding-bottom: 40px; }
-    .fresh-hero-title { font-size: 48px; }
-    .products-head1 { font-size: 36px; margin: 60px 0 30px; }
-    
-    .menu-wrap { padding: 0 20px 60px; }
-    .item { padding: 20px 0; }
-    .item-name { font-size: 22px; }
-    .item-price { font-size: 16px; }
-    
+    #freshjuice-hero {
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+
+    .fresh-hero-title {
+        font-size: 48px;
+    }
+
+    .products-head1 {
+        font-size: 36px;
+        margin: 60px 0 30px;
+    }
+
+    .menu-wrap {
+        padding: 0 20px 60px;
+    }
+
+    .item {
+        padding: 20px 0;
+    }
+
+    .item-name {
+        font-size: 22px;
+    }
+
+    .item-price {
+        font-size: 16px;
+    }
+
     .back-btn {
         margin-bottom: 20px;
         font-size: 10px;

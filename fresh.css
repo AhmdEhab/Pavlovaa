@@ -131,7 +131,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Products Grid --- */
 
 .products-head1 {
     color: #f4c27a;
@@ -253,44 +252,42 @@ body {
     border: 1px solid rgba(216, 155, 60, 0.3);
 }
 
-/* --- Specific Backgrounds --- */
 #Mango::before {
-    background-image: url(images/mango.png);
+    background-image: url(images/mango.webp);
 }
 
 #strawberry::before {
-    background-image: url(images/strawberry.png);
+    background-image: url(images/strawberry.webp);
 }
 
 #guava::before {
-    background-image: url(images/guava.png);
+    background-image: url(images/guava.webp);
 }
 
 #Banana::before {
-    background-image: url(images/banana.png);
+    background-image: url(images/banana.webp);
 }
 
 #Orange::before {
-    background-image: url(images/orange.png);
+    background-image: url(images/orange.webp);
 }
 
 #SWM::before {
-    background-image: url(images/STWM.png);
+    background-image: url(images/STWM.webp);
 }
 
 #GWM::before {
-    background-image: url(images/GWM.png);
+    background-image: url(images/GWM.webp);
 }
 
 #Lemon::before {
-    background-image: url(images/lemon.png);
+    background-image: url(images/lemon.webp);
 }
 
 #LM::before {
-    background-image: url(images/lemonwithmint.png);
+    background-image: url(images/lemonwithmint.webp);
 }
 
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
     #freshjuice-hero {
         padding-top: 80px;

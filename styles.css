@@ -457,15 +457,15 @@ body {
 }
 
 .categories-card1 {
-    background-image: url(images/juice.png);
+    background-image: url(images/juice.webp);
 }
 
 .categories-card2 {
-    background-image: url(images/smoothie.png);
+    background-image: url(images/smoothie.webp);
 }
 
 .categories-card3 {
-    background-image: url(images/milkshake3.png);
+    background-image: url(images/milkshake3.webp);
 }
 
 .categories-card1::before,
@@ -946,9 +946,6 @@ body {
 }
 
 
-/* ============================================
-   GALLERY GRID
-   ============================================ */
 
 .gallery-grid {
     display: grid;
@@ -1222,7 +1219,7 @@ body {
         display: flex;
     }
 
-    /* Hero */
+
     .hero-content {
         max-width: 90%;
         padding: 0 20px;

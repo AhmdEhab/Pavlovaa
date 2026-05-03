@@ -131,7 +131,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Products Grid --- */
 
 .products-head1 {
     color: #f4c27a;
@@ -253,36 +252,34 @@ body {
     border: 1px solid rgba(216, 155, 60, 0.3);
 }
 
-/* --- Specific Backgrounds --- */
 #StrawSun::before {
-    background-image: url(images/stsun.png);
+    background-image: url(images/stsun.webp);
 }
 
 #berrysun::before {
-    background-image: url(images/berrysun.png);
+    background-image: url(images/berrysun.webp);
 }
 
 #ChSun::before {
-    background-image: url(images/chosun.png);
+    background-image: url(images/chosun.webp);
 }
 
 #CaramelSun::before {
-    background-image: url(images/carasun.png);
+    background-image: url(images/carasun.webp);
 }
 
 #OroeSun::before {
-    background-image: url(images/oreosun.png);
+    background-image: url(images/oreosun.webp);
 }
 
 #Lotussun::before {
-    background-image: url(images/lotussun.png);
+    background-image: url(images/lotussun.webp);
 }
 
 #ColaSun::before {
-    background-image: url(images/colasun.png);
+    background-image: url(images/colasun.webp);
 }
 
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
     #freshjuice-hero {
         padding-top: 80px;

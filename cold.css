@@ -131,8 +131,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Products Grid --- */
-
 .products-head1 {
     color: #f4c27a;
     font-family: 'Cormorant Garamond', serif;
@@ -253,36 +251,34 @@ body {
     border: 1px solid rgba(216, 155, 60, 0.3);
 }
 
-/* --- Specific Backgrounds --- */
 #f1::before {
-    background-image: url(images/fraaapng.png);
+    background-image: url(images/fraaapng.webp);
 }
 
 #f2::before {
-    background-image: url(images/caramelfrap.png);
+    background-image: url(images/caramelfrap.webp);
 }
 
 #f3::before {
-    background-image: url(images/chocofrap.png);
+    background-image: url(images/chocofrap.webp);
 }
 
 #icecoffe::before {
-    background-image: url(images/icecoffe.png);
+    background-image: url(images/icecoffe.webp);
 }
 
 #icedcara::before {
-    background-image: url(images/icedcara.png);
+    background-image: url(images/icedcara.webp);
 }
 
 #Mocha::before {
-    background-image: url(images/mochaa.png);
+    background-image: url(images/mochaa.webp);
 }
 
 #whitemocha::before {
-    background-image: url(images/whitemochaaa.png);
+    background-image: url(images/whitemochaaa.webp);
 }
 
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
     #freshjuice-hero {
         padding-top: 80px;

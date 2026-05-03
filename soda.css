@@ -131,8 +131,6 @@ body {
     box-shadow: 0 0 10px #d89b3c;
 }
 
-/* --- Products Grid --- */
-
 .products-head1 {
     color: #f4c27a;
     font-family: 'Cormorant Garamond', serif;
@@ -254,35 +252,33 @@ body {
 }
 
 #watermelonsoda::before {
-    background-image: url(images/melonsoda.png);
+    background-image: url(images/melonsoda.webp);
 }
 
 #berrysoda::before {
-    background-image: url(images/berrysoda.png);
+    background-image: url(images/berrysoda.webp);
 }
 
 #peachsoda::before {
-    background-image: url(images/peachsoda.png);
+    background-image: url(images/peachsoda.webp);
 }
 
 #passion::before {
-    background-image: url(images/hawai.png);
+    background-image: url(images/hawai.webp);
 }
 
 #tropical::before {
-    background-image: url(images/trobiacal.png);
+    background-image: url(images/trobiacal.webp);
 }
 
 #pineapplesoda::before {
-    background-image: url(images/pinapplesoda.png);
+    background-image: url(images/pinapplesoda.webp);
 }
 
 #Mojitto::before {
-    background-image: url(images/mojito.png);
+    background-image: url(images/mojito.webp);
 }
 
-
-/* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
     #freshjuice-hero {
         padding-top: 80px;
